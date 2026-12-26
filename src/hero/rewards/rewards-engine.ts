@@ -429,7 +429,7 @@ export class HeroRewardsEngine {
     }
 
     // Execute transfer to user's wallet
-    const txHash = await this.transferRewardsToWallet(walletAddress, claimAmount, preferredCurrency);
+    const txHash = await this.transferRewardsToWallet(record.walletAddress, claimAmount, preferredCurrency);
 
     // Update records
     const now = Date.now();

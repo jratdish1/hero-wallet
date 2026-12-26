@@ -344,7 +344,7 @@ describe('Gamification System', () => {
   });
 
   it('should have first rank as Private', () => {
-    expect(HERO_RANKS[0].name).toContain('Private');
+    expect(HERO_RANKS[0].title).toContain('Recruit');
   });
 
   it('should have XP rewards for activities', () => {

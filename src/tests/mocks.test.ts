@@ -243,13 +243,6 @@ export const MOCK_FALLBACK_PROVIDER_JSON_CONFIG_SEPOLIA: FallbackProviderJsonCon
     chainId: 11155111,
     providers: [
       {
-        provider: 'https://sepolia.drpc.org',
-        priority: 3,
-        weight: 3,
-        maxLogsPerBatch: 2,
-        stallTimeout: 2500,
-      },
-      {
         provider: 'https://ethereum-sepolia-rpc.publicnode.com',
         priority: 3,
         weight: 2,
